@@ -1,0 +1,25 @@
+# Build directories
+build/
+bin/
+obj/
+
+# JUCE generated files
+JuceLibraryCode/
+Builds/
+
+# IDE files
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# User specific IRs/settings if they were inside the folder (optional)
+*.wav
+*.ir
